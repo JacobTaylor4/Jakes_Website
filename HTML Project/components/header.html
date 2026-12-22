@@ -1,0 +1,128 @@
+<!--     This is the Top bar html document        -->
+<header>
+    <nav class="top_bar">
+        <ul>
+
+            <!--     Screen Reader HTML Section        -->
+
+            <li id="reader-item">
+
+                <h3>Screen-Reader</h3>
+                <div class="reader-controls">
+
+                    <button id="readerToggle" type="button">
+                        <span id="readerIcon" aria-hidden="true">▶</span>
+                        <span id="readerLabel">Read Page</span>
+                    </button>
+
+                    <button id="readerPrevious" type="button" disabled>
+                        ⏮ Previous
+                    </button>
+
+                    <button id="readerNext" type="button" disabled>
+                        Next ⏭
+                    </button>
+
+                    <div class="volume-control">
+                        <label for="readerVolume">Volume</label>
+
+                        <input type="range" id="readerVolume" min="0" max="1" step="0.05" value="1">
+
+                        <output id="volumeValue">100%</output>
+                    </div>
+
+                    <span id="readerStatus" aria-live="polite">Ready</span>
+
+                </div>
+            </li>
+
+            <!--     Project Drop Down button and box       -->
+ 
+            <br>
+            <!--  
+            Note: Might bring back later once I need to expand on my projects
+
+            <li class="dropDownElement">
+                <button class='topTitle dropdown-button'>
+                    Projects ▼
+                </button>
+
+                <div class="ProjectsDropDown dropdown-content" hidden>
+                       <a href="Projects.html" rel="noopener noreferrer">
+                        <span>Projects</span>
+                    </a>
+                    <br>
+                    <br>
+                    <a href="About_Me.html" rel="noopener noreferrer">
+                        <span>AwesomeShell</span>
+                    </a>
+                </div>
+            </li>
+
+             -->
+
+            <li><a href="Projects.html" rel="noopener noreferrer">Projects</a></li>
+
+
+            <!--     Contact Drop Down button and box       -->
+
+            <li class="dropDownElement">
+                <button class='topTitle dropdown-button'>
+                    Contact ▼
+                </button>
+
+                <div class="ContactDropDown dropdown-content" hidden>
+                    <a href="https://www.linkedin.com/public-profile/settings/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_self_edit_contact_info%3BKN3sDiEHRy6VermHqRlQYg%3D%3D"
+                        target="_blank">
+                        <img src="https://cdn-icons-png.flaticon.com/128/3536/3536505.png" alt="LinkedIn Logo"
+                            width="50" height="50">
+                        <span>Linkedin</span>
+                    </a>
+
+                    <a href="https://github.com/JacobTaylor4" target="_blank">
+                        <img src="https://cdn-icons-png.flaticon.com/128/3291/3291695.png" alt="Github Logo" width="50"
+                            height="50">
+                        <span>Github</span>
+                    </a>
+
+                    <a href="https://profile.indeed.com/?hl=en_US&co=US&from=gnav-notifcenter" target="_blank">
+                        <img src="https://www.svgrepo.com/show/306231/indeed.svg" alt="Indeed Logo" width="50"
+                            height="50">
+                        <span>Indeed</span>
+                    </a>
+
+                    <p>
+
+                        Email: jacobtaylor.xyz10@gmail.com
+                    </p>
+                </div>
+            </li>
+
+            <!--     Resources Drop Down button and box       -->
+
+            <li class="dropDownElement">
+                <button class='topTitle dropdown-button'>
+                    Resources ▼
+                </button>
+
+                <div class="ResourcesDropDown dropdown-content" hidden>
+                    <p>
+                        <span>Coding Resources:</span>
+                        <a href="https://codepen.io/trending" target="_blank"><span>CodePen</span></a>,
+                        <a href="https://www.codecademy.com/" target="_blank"><span>Codecademy</span></a>
+                    </p>
+
+                    <p>
+                        <span>AP Resources:</span>
+                        <a href="https://www.collegeboard.org/" target="_blank"><span>CollegeBoard</span></a>,
+                        <a href="https://www.khanacademy.org/" target="_blank"><span>Khan Academy</span></a>
+                    </p>
+                </div>
+            </li>
+
+            <!--     About Me redirect link    -->
+
+            <li><a href="About_Me.html" rel="noopener noreferrer">About-Me</a></li>
+        </ul>
+    </nav>
+</header>

@@ -1,0 +1,555 @@
+/*  Beggining attributes for all elements    */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  background-color: black;
+}
+
+/*  This is the Title attributes  */
+
+
+.background_title {
+  padding: 1px;
+  background-image: url("./Media/background-with-printed-circuit-board-concept-modern-technologies.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  gap: 2%;
+  border-bottom: 1px solid white;
+}
+
+#flexTitle {
+  display: flex;
+  flex-direction: column;
+  margin-top: 3%;
+}
+
+#flexImgTopText {
+  margin-top: clamp(30px, 19vw, 200px);
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 3%;
+}
+
+#topTitle {
+  padding: clamp(2px, 3vw, 5px);
+  color: white;
+  font-size: clamp(2px, 2vw, 35px);
+  text-align: center;
+  font-family: 'Lato';
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  align-self: center;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+#flexTitle img {
+  width: clamp(2px, 10vw, 200px);
+  height: clamp(2px, 10vw, 200px);
+  border-radius: 5%;
+  border: 1px solid white;
+}
+
+.top_hr {
+  width: 70%;
+  color: white;
+}
+
+#topText {
+
+  background-color: #0a090c;
+  border-radius: 10px;
+  padding: clamp(2px, 3vw, 5px);
+  color: white;
+  font-size: clamp(2px, 1.5vw, 18px);
+  text-align: center;
+  font-family: Georgia;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  flex: 1 1 auto;
+  width: 70%;
+  align-self: center;
+  margin-top: 1%;
+  background-color: rgba(0, 0, 0, 0.5);
+
+}
+
+/*  Normal Text Formats  */
+
+.normalHeader {
+
+  text-align: center;
+  font-size: clamp(2px, 2.5vw, 28px);
+  font-family: 'Lato';
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  color: white;
+
+}
+
+.normalHr {
+  width: 80%;
+  color: white;
+
+}
+
+.Normal_Section p {
+
+  font-size: clamp(2px, 3vw, 30px);
+  font-family: Georgia;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.5;
+  color: white;
+}
+
+.Normal_Section li {
+  font-size: clamp(2px, 3vw, 30px);
+  font-family: Palatino;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.5;
+  color: white;
+
+}
+
+.Normal_Section h2 {
+  font-size: clamp(2px, 3vw, 30px);
+  font-family: Arial, Helvetica, sans-serif;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.5;
+  text-align: center;
+  color: white;
+}
+
+/*  Standard Caption Image edit template  */
+
+.CaptionImgProp {
+  width: 30%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ImgCaptionTemp {
+  font-size: clamp(2px, 3vw, 30px);
+  font-family: Georgia;
+  width: 30%;
+  margin-left: auto;
+  margin-right: auto;
+  font-style: italic;
+  background-color: black;
+  color: white;
+  width: fit-content;
+}
+
+
+/*  
+ 4 grid template with a 
+ 
+ image, text
+ text, image
+ 
+ layout template
+ 
+ */
+
+.grid_image_container {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+
+  display: grid;
+  place-items: center;
+  grid-template-areas: "image1 text1"
+    "text2 image2";
+  width: 100% !important;
+  width: fit-content;
+  margin-top: clamp(50px, 5vw, 100px);
+  overflow: hidden;
+
+
+}
+
+.grid_image1 {
+  grid-area: image1;
+  width: clamp(100px, 20vw, 300px);
+  height: clamp(100px, 20vw, 300px);
+  border: 1px solid #fff;
+  padding: 1px;
+  background-size: contain;
+  border-radius: 100%;
+  overflow: hidden;
+}
+
+.grid_image2 {
+  grid-area: image2;
+  width: clamp(100px, 20vw, 300px);
+  height: clamp(100px, 20vw, 300px);
+  border: 1px solid #fff;
+  padding: 1px;
+  background-size: contain;
+  border-radius: 100%;
+  overflow: hidden;
+}
+
+#grid_text1 {
+  grid-area: text1;
+
+
+  font-family: georgia;
+  padding: clamp(2px, 1vw, 10px);
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+  font-size: clamp(2px, 3vw, 35px);
+}
+
+#grid_text2 {
+
+  grid-area: text2;
+
+  font-family: georgia;
+  padding: clamp(2px, 1vw, 10px);
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+  font-size: clamp(2px, 3vw, 35px);
+}
+
+/*  standard grid design for a video  */
+
+#gridBoxVideo {
+  display: grid;
+  place-items: center;
+
+}
+
+/*  standard sizing attributes for all videos */
+
+video {
+  height: clamp(100px, 50vw, 350px);
+  width: clamp(100px, 50vw, 700px);
+}
+
+/*  All the form attributes */
+
+form {
+
+  font-size: clamp(5px, 4vw, 40px);
+  background-color: rgb(32, 31, 31);
+  padding: clamp(5px, .5vw, 10px);
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+label {
+  color: white;
+  text-align: right;
+  margin-right: clamp(20px, 50vw, 50px);
+}
+
+
+input[type=text],
+input[type=email],
+input[type=tel],
+textarea[type=text],
+select {
+  box-sizing: border-box;
+  width: 40%;
+  padding: clamp(5px, .5vw, 10px);
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font-size: clamp(1px, 3vw, 30px);
+
+}
+
+
+button[type=submit] {
+  width: 40%;
+  font-size: clamp(1px, 4vw, 30px);
+  background-color: #09f;
+  color: white;
+  padding: clamp(5px, .5vw, 10px);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button[type=submit]:hover {
+  background-color: #07d;
+
+
+}
+
+/*  copyright text attributes  */
+
+#copyright {
+  margin-top: clamp(10px, 8vw, 100px);
+  padding: 40px 10px 0 10px;
+  font-size: clamp(3px, 3.5vw, 30px);
+  text-align: center;
+  color: white;
+  font-family: georgia;
+}
+
+/*  Changing date text attributes  */
+
+#current-date {
+  padding: 40px 10px 0 10px;
+  font-size: clamp(3px, 3.5vw, 30px);
+  text-align: center;
+  color: white;
+  font-family: georgia;
+  margin-bottom: clamp(10px, 8vw, 100px)
+}
+
+/*  Start of About_Me specific code  */
+
+/*  Specific firework image properties  */
+
+#firework-image {
+  max-width: 100%;
+  width: 45%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#firework-image-caption {
+
+  position: absolute;
+  top: 85%;
+  left: 40%;
+  font-size: clamp(2px, 2vw, 30px);
+  font-family: Georgia;
+  width: 80%;
+  margin-left: none;
+  margin-right: none;
+  line-height: none;
+  background-color: #fff;
+  width: fit-content;
+  font-style: italic;
+  opacity: 50%;
+  color: black;
+}
+
+#firework-image-container {
+  position: relative;
+}
+
+/*  Specific AP image properties (text overlay onto image)  */
+
+#AP-image {
+  max-width: 100%;
+  width: 30%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#AP-image-caption {
+
+  position: absolute;
+  top: 85%;
+  left: 45%;
+  font-size: clamp(2px, 2vw, 30px);
+  font-family: Georgia;
+  width: 80%;
+  margin-left: none;
+  margin-right: none;
+  line-height: none;
+  background-color: #c0bcbc;
+  width: fit-content;
+  font-style: italic;
+  opacity: 50%;
+  color: black;
+}
+
+#AP-image-container {
+  position: relative;
+}
+
+/*  Specific Bad Soldering image properties (text overlay onto image)  */
+
+#badSoldering-image {
+  max-width: 100%;
+  width: 25%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#badSoldering-image-caption {
+
+  position: absolute;
+  top: 85%;
+  left: 42.5%;
+  font-size: clamp(2px, 2vw, 30px);
+  font-family: Georgia;
+  width: 80%;
+  margin-left: none;
+  margin-right: none;
+  line-height: none;
+  background-color: #c0bcbc;
+  width: fit-content;
+  font-style: italic;
+  opacity: 90%;
+  color: black;
+}
+
+#badSoldering-image-container {
+  position: relative;
+}
+
+/*  Caption attributes for my highschool graduation video using the standard grid design for a video  */
+
+#HighschoolGraduationFigCaption {
+  font-size: clamp(2px, 3vw, 30px);
+  font-family: Georgia;
+  width: 30%;
+  margin-left: auto;
+  margin-right: auto;
+  font-style: italic;
+  background-color: black;
+  color: white;
+  width: fit-content;
+}
+
+
+/*  end of About_Me specific code  */
+
+
+/*  Adjusting screen sizes that are 768px or smaller */
+
+
+@media screen and (max-width:768px) {
+
+  input[type=text],
+  input[type=email],
+  input[type=tel],
+  textarea[type=text],
+  select {
+    box-sizing: border-box;
+    width: 70%;
+    padding: clamp(5px, .5vw, 10px);
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-size: clamp(1px, 3vw, 20px);
+  }
+
+  button[type=submit] {
+    width: 70%;
+    font-size: clamp(1px, 3vw, 20px);
+    background-color: #09f;
+    color: white;
+    padding: clamp(5px, .5vw, 10px);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  /*  Start of About_Me specific code  */
+
+  #firework-image {
+    max-width: 100%;
+    width: 50%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #firework-image-caption {
+
+    position: absolute;
+    top: 85%;
+    left: 35%;
+    font-size: clamp(2px, 2vw, 30px);
+    font-family: Georgia;
+    width: 80%;
+    margin-left: none;
+    margin-right: none;
+    line-height: none;
+    background-color: #fff;
+    width: fit-content;
+    font-style: italic;
+    opacity: 50%;
+    color: black;
+  }
+
+
+  #AP-image {
+    max-width: 100%;
+    width: 35%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #AP-image-caption {
+
+    position: absolute;
+    top: 85%;
+    left: 45%;
+    font-size: clamp(2px, 2vw, 30px);
+    font-family: Georgia;
+    width: 80%;
+    margin-left: none;
+    margin-right: none;
+    line-height: none;
+    background-color: #c0bcbc;
+    width: fit-content;
+    font-style: italic;
+    opacity: 50%;
+    color: black;
+  }
+
+
+  #badSoldering-image {
+    max-width: 100%;
+    width: 30%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #badSoldering-image-caption {
+
+    position: absolute;
+    top: 85%;
+    left: 40%;
+    font-size: clamp(2px, 2vw, 30px);
+    font-family: Georgia;
+    width: 80%;
+    margin-left: none;
+    margin-right: none;
+    line-height: none;
+    background-color: #c0bcbc;
+    width: fit-content;
+    font-style: italic;
+    opacity: 90%;
+    color: black;
+  }
+
+  /*  end of About_Me specific code  */
+
+}

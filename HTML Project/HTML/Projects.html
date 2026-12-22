@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <div id="page-content">
+    <title>Jake's Website Projects</title>
+    <div class='background_title'>
+
+      <!--     This is the title introduction section of the website         -->
+
+      <div id="flexTitle">
+        <div id="flexImgTopText">
+          <h1 id="topTitle">
+            Welcome to The Projects Page
+          </h1>
+        </div>
+        <hr class="top_hr">
+        <h2 id="topText">
+          Hello, my name is Jacob. This page of my website talks about the projects I have worked on.
+          It also includes links to my repositories and other relevant resources. The other sections
+          of the webpage can be accessed by the top, there is also a screen reader.
+        </h2>
+      </div>
+    </div>
+
+    <!--  File references / style references      -->
+
+    <link href='../Global.css' rel='stylesheet'>
+    <link href='../components/header.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <script src="../js/load-header.js" defer></script>
+    <script src="../js/reader.js" defer></script>
+    <script src="../js/dropDown.js" defer></script>
+
+</head>
+
+<body>
+  <div id="header"></div>
+  <main>
+    <br>
+
+    <!--  Awesomeshell    -->
+
+    <hr class="normalHr">
+    <header class="normalHeader">
+      Awesomeshell:
+    </header>
+    <hr class="normalHr">
+    <section class="Normal_Section">
+   <h2>
+    Language(s): Windows Powershell
+   </h2>
+
+   <p>
+Awesome shell is a cybersecurity based application written in powershell.
+ The application performs basic cybersecurity functions such as changing 
+ passwords with character specification, collection of  accounts that 
+ are locked and can not be used currently, accounts that have expired 
+ passwords which should be changed due to an account holding a password 
+ too long, the last main feature is to see all stale users , which are 
+ users that have been inactive for 7 days or more. These features allow 
+ the user to perform basic cybersecurity functions within an excel sheet.
+   </p>
+
+    <h2>
+    <a href="https://github.com/JacobTaylor4/AwesomeShell" target="_blank">Github Link for AwesomeShell</a>
+   </h2>
+</section>
+<!--  Jakes Website    -->
+
+    <hr class="normalHr">
+    <header class="normalHeader">
+      Jakes Website:
+    </header>
+    <hr class="normalHr">
+    <section class="Normal_Section">
+   <h2>
+    Language(s): HTML, CSS, javascript
+   </h2>
+
+   <p>
+  This is the website you are on right now. This website's core features
+  are that it includes a top navigation bar, picture manipulation, text 
+  to speech reader built in, and a form to send me information via 
+  email. This project creates an area where someone can be able to look
+  at my projects, about me and my story, along with this project 
+  allowing others to see what I can do mostly from scratch. Most of the
+  javascript was made through templates although the css and html portions
+  were developed primarily by me.
+  </p>
+</section>
+
+<!--  Version Control project    -->
+
+    <hr class="normalHr">
+    <header class="normalHeader">
+      Version Control:
+    </header>
+    <hr class="normalHr">
+    <section class="Normal_Section">
+   <h2>
+    Language(s): git
+   </h2>
+
+   <p>
+  I learned a lot more about git from this project in how it interacted with
+  my project(s). The project  was about creating a repository inside of my 
+  institutions subgroup then using a pipeline to be able to work on said 
+  project where you would create certain scenarios where you had to for 
+  instance merge a project. This project expanded my knowledge on how git 
+  worked for specific scenarios and how those changes were seen on other 
+  devices and in the projects themselves
+   </p>
+
+    <h2>
+    <a href="https://github.com/JacobTaylor4/Version_Control" target="_blank">Github Link for Version Control</a>
+   </h2>
+</section>
+  </main>
+</body>
+
+<!--  copyright with also today's date   -->
+
+<footer>
+  <p id="copyright">© Jacob Taylor</p>
+  <div id="current-date"></div>
+  <script>
+    document.getElementById("current-date").textContent =
+      "Today's date: " + new Date().toLocaleDateString();
+
+    console.log("Resume website loaded successfully.");
+  </script>
+</footer>
+</div>
+</body>
+
+</html>
